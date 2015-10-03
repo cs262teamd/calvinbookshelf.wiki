@@ -1,4 +1,4 @@
-Assuming that you've already taken CS214, you should already be familiar with
+Assuming that you've already taken CS214, you should be familiar with
 how to use both `git` and [GitHub](https://github.com). That being said, CS214
 taught us how to use Git repositories for personal projects, which is not what
 they're usually used for.
@@ -7,6 +7,12 @@ Version Control Software like `git` gets a lot more complicated when multiple
 people are submitting contributions to the same repository. The rest of this 
 README is dedicated to explaining how to effectively use `git` for a collaborative 
 project.
+
+**Note:** If you haven't taken CS214 yet or if you feel like you need to freshen up
+on the `git` basics (i.e. `git status`, `git add`, `git commit`, `git checkout`),
+then you should check out this 
+[interactive Git tutorial](https://www.codeschool.com/courses/try-git). It's short, 
+painless, and really informative.
 
 ***
 
@@ -60,13 +66,11 @@ idea of what these commands mean.
     $ git push --set-upstream origin <the_branch_name>
     ```
 
-6. Create a Pull-Request by going to the team repo's GitHub page and hitting the green 
-"compare & send pull request" button.
+6. Create a pull request by going to the team repo's GitHub page and hitting the green 
+"compare & send pull request" button. Review your changes, then hit the submit button.
 
-7. Review your Pull-Request, then hit the submit button.
-
-**IMPORTANT NOTE:**
-*Please* make sure that your changes don't break anything before submitting the Pull-Request.
+**Note:**
+*Please* make sure that your changes don't break anything before submitting the pull request.
 The reviewer will be able to catch some problems, but I can assure you that she/he is not perfect and we're not using any CI tools to check for mistakes.
 
 ***
@@ -100,6 +104,7 @@ You'll need to specify the location of `upstream` for later use.
 $ git remote add upstream https://github.com/cs262teamd/client.git
 ```
 
+***
 
 ## The Submission Workflow
 
@@ -197,6 +202,7 @@ GUI), and hit Submit.
 Don't forget to add a comment stating what you've changed and/or the pointing
 out the Issues that you've fixed.
 
+***
 
 ## Issues are a Wonderful Thing
 
