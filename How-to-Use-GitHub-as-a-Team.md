@@ -168,7 +168,7 @@ $ git rebase --continue
 Note: If it looks like your rebase is going wrong, don't panic - just enter
 `git rebase --abort` and ask for help. 
 
-#### Pushing to the Upstream Repo
+#### Pushing to the upstream repo
 
 Now that you've: 
 
