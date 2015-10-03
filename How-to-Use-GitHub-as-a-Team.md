@@ -1,6 +1,3 @@
-
-# How to use GitHub as a Team
-
 Assuming that you've already taken CS214, you should already be familiar with
 how to use both `git` and [GitHub](https://github.com). That being said, CS214
 taught us how to use Git repositories for personal projects, which is not what
