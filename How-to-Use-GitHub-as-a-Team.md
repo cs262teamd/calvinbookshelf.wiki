@@ -95,14 +95,13 @@ $ git clone https://github.com/<your_GitHub_username>/client.git
 $ cd client
 ```
 
-#### Add your remote upstream
+#### Setting your remote upstream
 
 You'll need to specify the location of `upstream` for later use.
 
 ```bash
 $ git remote add upstream https://github.com/cs262teamd/client.git
 ```
-
 
 
 ## The Submission Workflow
@@ -174,7 +173,7 @@ Note: If it looks like your rebase is going wrong, don't panic - just enter
 
 #### Pushing to the Upstream Repo
 
-Once you've: 
+Now that you've: 
 
 1. Made sure that your HEAD and `origin` are up to date with `upstream`
 2. Made changes on a *new* branch with a clear label
@@ -189,17 +188,17 @@ Don't bother pushing them to `origin` -- they'll be added in the future
 if your changes pass the code review and end up getting merged.
 
 
-#### Creating the Pull-Request
+#### Submitting a pull request
 
 This part is easy - just head over to the team repo's 
-[GitHub page](https://github.com/cs262teamd/client) and the "Create
-Pull-Request" button should appear.
+[GitHub page](https://github.com/cs262teamd/client) and a green "compare &
+submit pull request" button should appear.
 
 You'll then want to look over the changes you made (using GitHub's neat
 GUI), and hit Submit.
 
 Don't forget to add a comment stating what you've changed and/or the pointing
-out the issues that you've fixed.
+out the Issues that you've fixed.
 
 
 ## Issues are a Wonderful Thing
