@@ -1,0 +1,1 @@
+![calvinbookshelf Database Model](https://files.slack.com/files-pri/T0AUREMQC-F0EDYQUGL/databasemodel.png?pub_secret=52ac3e472a)
