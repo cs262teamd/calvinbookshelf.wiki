@@ -9,6 +9,7 @@ SLAAP
 **Introduction**
 
 Thank you for agreeing to do this usability test for the Calvin Bookshelf website. We would like to see first-hand what it’s like for Calvin students to use the site, which we hope will help us improve the site.  
+
 I don’t know how much you were told about our site before this session so I will explain it to you now. Calvin bookshelf is a website that allows students to buy and sell textbooks needed for classes. This will allow you to get better deals than at the bookstore.
 
 For this test, we’ll ask you to do certain tasks related to buying and selling books on a website. We’d like you to think out loud as much as possible while you’re navigating the website.  If you have questions, feel free to ask but keep in mind that they might not be answered right away because we are interested in what you would do if you did not have someone to help.  If you have comments, go ahead and say them.  We’ll record your comments, but won’t make them public.  If, for any reason, you’d like to quit this test, then just say so.
