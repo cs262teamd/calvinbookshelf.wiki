@@ -17,8 +17,6 @@ Before we begin I’m going to remind you that we’re testing the site, not you
 
 **Background Questions**
 
-Before we begin, do you have any questions for me?
-
 Did you purchase your books for this semester from the Calvin bookstore? Online or in person?
 
 We are about to begin the test, please try to think out loud as much as possible. 
@@ -48,6 +46,9 @@ f.	Make an offer on this book:
       i.	Fundamentals of Chemistry
 
 g.	Is the process for making offers intuitive for you? Is there anything you don’t like?
+
+3. Do you have any questions for us?
+   Would you consider using this app?
 
 **Thanks**
 
