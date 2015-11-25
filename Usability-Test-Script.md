@@ -39,13 +39,13 @@ b.	What do you think about the sell page now that you’ve used it?
 
 c.	Find your way back to the homepage
 
-d.	Search for an English book
+d.	Find the price of Essential English
 
 e.	What do you think of the results page? Is it what you would expect? Is that a good thing?
 
 f.	Make an offer on this book:
 
-      i.	Meditations on Philosophy
+      i.	Fundamentals of Chemistry
 
 g.	Is the process for making offers intuitive for you? Is there anything you don’t like?
 
