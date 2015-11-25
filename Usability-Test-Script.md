@@ -35,6 +35,10 @@ a.	I would like you to try to sell this used book:
 
      ii.	By: Anita Knapp
 
+    iii.        Price: $25
+
+     iv.        Used
+
 b.	What do you think about the sell page now that you’ve used it?
 
 c.	Find your way back to the homepage
