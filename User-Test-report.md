@@ -10,7 +10,6 @@ Everyone found the page quickly and was able to enter the information. Based on 
 Overall everyone was familiar with the login process and (after being told that we were not storing their passwords) logged in quickly.
 4.	Searching and results page. Here we were checking that users could use the search and navigate the results to find a book.
 The search functionality was added after the tests were over.  We are planning on changing the results to be able to display multiple offers of a textbook more effectively.
-5.	Contacting the seller. We wanted to know if users would be able to figure out how to contact a seller to purchase a book.
+5.	Contacting the seller. We wanted to know if users would be able to figure out how to contact a seller to purchase a book. Many wanted to be able to customize the message being sent to the seller so we are currently working on that.
 
-Many wanted to be able to customize the message being sent to the seller so we are currently working on that.
 Thank you again for your contribution to Calvin bookshelf, we appreciated it. We hope you will all be able to use this site in the near future.
