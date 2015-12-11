@@ -1,5 +1,5 @@
 ### Usability:
-* Minimalist interface with core functionality clearly visible. Any student can locate the search and sell pages with no instruction.
+* Any student can locate the search and sell pages with no instruction.
 * User should be able to find the home page in one click from any page.
 * User should be able to view their books all in one place
 * If the user makes a mistake such as an input error, the website should explain what went wrong.
@@ -15,7 +15,8 @@
 * Every page should load in under a second with the exception of a large search. This does not account for a client with a slow connection.
 
 ### Supportability: 
-* A well-documented and understandable back-end architecture that allows for quick updates and less downtime. Other coders can update features without explanation.
+* A well-documented back-end architecture and README that allows for quick updates and less downtime. 
+* Other coders can update features without explanation.
 * FAQ that explains how to use the website to new users, allowing each client to understand the website without 3rd party instruction.
 
 ### Security: 
