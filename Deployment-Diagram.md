@@ -1,2 +1,2 @@
 #Deployment Diagram
-![Deployment Diagram](https://slack-files.com/T0AUREMQC-F0GJXPE7Q-5a77eebe77)
+![Deployment Diagram](https://files.slack.com/files-pri/T0AUREMQC-F0GJXPE7Q/deployment_diagram.png?pub_secret=5a77eebe77)
